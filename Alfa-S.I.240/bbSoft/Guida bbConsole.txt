@@ -1,0 +1,30 @@
+La bbConsole sfrutta un LCD 20x4 controllato da un pic18f4620, il quale tramite i pin:
+A0, A1, A2, A3, A4, A5, B0, B1. E' collegato ai pulsanti del Controller rispettivamente
+/\, \/, <-, ->,  A,  B,  C,  D.
+
+Mappa funzioni:
+		bbcontrollerCostant.c //Costanti utilizzate nei driver del controller
+		
+		bbcontrollerDriver.c
+					void ZPad(void) {Azzera arrey Pad[NCM]}
+					void DefDelay(void) {Setta i delay di ogni tasto, modificabile a seconda del videogames programmato}
+					void PDelay(void) {Incrementa di 1 ogni valore dell'array delay[8]}
+					void ContTast(int8 input) {Controlla lo stato di un pulsante sfruttando anche i delay
+								   1° IF requisiti per accettare: tasto premuto(pin=0), 
+												  valore massimo di tasti premuti(NCM) non superato(tp)
+								   2° IF requisiti per accettare: se delay[id] è multiplo di delayIniz[id] vuol dire che
+												  il tasto può essere letto nel caso fosse stato tenuto
+								                            ELSE: premuto nel caso sia stato premuto e lasciato delay[id]
+								   				  assume il valore di delayIniz[id]-1 che a causa del incremento
+												  arriverà al controllo successivo con un valore uguale 
+												  e quindi multiplo certo di delayIniz 
+												  che lo lascerà entrare nel 2° IF}
+					void Controller(void) {Controlla ogni tasto verificando tramite ContTast se assegnare il valore del tasto premuto}
+		
+		bbConsole.c		void Main(void) { 	
+								SetupLCD,
+							  	SetupDelayController: DefDelay();
+							While{ 	Controllo tasti premuti: Controller();
+							  	Videogames: vgNomeVideogioco();
+							  	Delay: delay_ms(100) a ciclo.
+								}

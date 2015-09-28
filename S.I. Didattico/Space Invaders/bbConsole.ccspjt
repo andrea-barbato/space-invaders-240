@@ -1,0 +1,23 @@
+[PROJECT]
+Target=bbConsole.hex
+Processor_Text=PIC18F4620
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=bbConsole.c
+[bbConsole.c]
+Type=4
+[mru-list]
+1=bbConsole.c
+[Units]
+Count=1
+1=bbConsole (main)
+
+[defines]
+buildcount=1
+
+[ProjectLog]
+Days=1
+D1=28-09-2015
+D1_L=1
+D1_L1=[48236]Project Closed.

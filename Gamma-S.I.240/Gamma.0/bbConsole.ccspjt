@@ -1,0 +1,25 @@
+[PROJECT]
+Target=bbConsole.hex
+Processor_Text=PIC18F4620
+CCSVersion=5.020
+Compiler=PCH
+[Target Data]
+FileList=bbConsole.c
+[Directories]
+Include=C:\Program Files (x86)\PICC\devices\;C:\Program Files (x86)\PICC\drivers\
+[bbConsole.c]
+Type=4
+[mru-list]
+1=bbConsole.c
+[Opened Files]
+1=bbConsole.c
+2=bbConsole.h
+3=..\..\..\..\..\..\..\..\Program Files (x86)\PICC\devices\18F4620.h
+4=na_lcd4x20D2Free.c
+5=bbControllerCostant.c
+6=bbControllerDriver.c
+7=vgSpaceInvaders240.c
+8=
+[Units]
+Count=1
+1=bbConsole (main)

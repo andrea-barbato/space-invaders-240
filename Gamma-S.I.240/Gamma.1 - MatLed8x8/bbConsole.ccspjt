@@ -1,0 +1,51 @@
+[PROJECT]
+Target=bbConsole.hex
+Processor_Text=PIC18F4620
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=bbConsole.c
+[Directories]
+Include=C:\Program Files (x86)\PICC\devices\;C:\Program Files (x86)\PICC\drivers\
+[bbConsole.c]
+Type=4
+[mru-list]
+1=bbConsole.c
+[Opened Files]
+1=bbConsole.c
+2=vgSpaceInvaders240.c
+3=bbMatrix.c
+4=bbMatLed8x8Driver.c
+5=bbControllerCostant.c
+6=bbControllerDriver.c
+7=bbMatLed8x8Driver.c
+8=vgSpaceInvaders240.c
+9=bbMatrix.c
+10=
+11=
+t1=1
+t2=17
+t3=1
+t4=1
+Count=4
+
+[ProjectLog]
+Days=1
+D1=20-11-2014
+D1_L=6
+D1_L1=[56638]Project Opened.
+D1_L2=[56850]Started Editing.
+D1_L3=[57417]Stopped Editing.
+TotalEdit=5
+TotalDebug=0
+D1_E=5
+D1_D=0
+D1_L4=[57833]Project Closed.
+D1_L5=[65783]Project Opened.
+D1_L6=[66184]Project Closed.
+
+[defines]
+buildcount=2
+[Units]
+Count=1
+1=bbConsole (main)

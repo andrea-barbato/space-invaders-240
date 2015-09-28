@@ -1,0 +1,23 @@
++++Meloni Corporation+++
+Cartella allegata all'articolo: "Programmare un Videogioco bidimensionale - Linguaggio C"
+
+In questa cartella troverete un piccolo esempio di utilizzo dell'algoritmo 4Fors.
+Nella troverete i seguenti file: 
+bbConsole.c Qui sono contenute le variabili globali e il MAIN.
+bbConsole.h Non apritelo nulla di inerente al videogames, e soprattutto non modificatelo!
+bbControllerCostant.c Qui sono inserite le costanti utilizzate per una più facile identificazione dei tasti del Controller.
+bbControllerDriver.c Driver del Controller.
+Console.dsn Tutto il compartimento Hardware che comporrà la nostra console programmabile simulato su Proteus.
+na_lcd4x20D2Free.c Driver per la gestione del LCD 4x20.
+vgSpaceInvaders240.c Codice del videogioco, con algoritmo 4Fors.
+
+Se non siete pratici di Proteus e Pic-C compiler(o altro compilatore) seguite queste indicazioni:
+Aprite per primo bbConsole.c e compilatelo.
+Ora se riguarderete la vostra cartella ci saranno molti più file, ma non vi interesseranno.
+Aprite Console.dsn cliccate 2 volte con il sinistro sul Pic ed alla voce Program file cliccate 
+	sull'iconcina della cartella, vi si aprirà un'altra scheda, se avete compilato il precedentemente bbConsole.c
+	troverete 2 file voi cliccate su quello .cof
+	Fatto questo schiacciate Play in basso a sinistra e cominciate a giocare tramite il Controller situato
+	in basso a sinistra del foglio di Proteus.
+
+ 
