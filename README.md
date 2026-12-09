@@ -1,5 +1,7 @@
 # space-invaders-240
 
+Italiano · [English](README.en.md)
+
 Una console per videogiochi fatta con un PIC alle superiori, fra il 2013 e il 2015, e il suo gioco: Space Invaders
 su un display LCD di testo 4x20. L'hardware è un PIC18F4620 a 10 MHz, un display 20x4 e un controller di 8
 pulsanti; tutto si prova nella simulazione di Proteus (`Console.dsn`), dove il controller è disegnato nel foglio
